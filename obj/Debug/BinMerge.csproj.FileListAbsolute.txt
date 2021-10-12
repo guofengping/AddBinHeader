@@ -1,0 +1,5 @@
+C:\Users\Guofenping\Documents\Visual Studio 2015\Projects\AddBinHeader\AddBinHeader\bin\Debug\AddBinHeader.exe.config
+C:\Users\Guofenping\Documents\Visual Studio 2015\Projects\AddBinHeader\AddBinHeader\bin\Debug\AddBinHeader.exe
+C:\Users\Guofenping\Documents\Visual Studio 2015\Projects\AddBinHeader\AddBinHeader\bin\Debug\AddBinHeader.pdb
+C:\Users\Guofenping\Documents\Visual Studio 2015\Projects\AddBinHeader\AddBinHeader\obj\Debug\AddBinHeader.exe
+C:\Users\Guofenping\Documents\Visual Studio 2015\Projects\AddBinHeader\AddBinHeader\obj\Debug\AddBinHeader.pdb

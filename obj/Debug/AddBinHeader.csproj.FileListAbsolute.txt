@@ -1,0 +1,1 @@
+c:\users\guofenping\documents\visual studio 2015\Projects\AddBinHeader\AddBinHeader\bin\Debug\AddBinHeader.exe.config
