@@ -74,6 +74,7 @@ namespace AddBinHeader
 
                 c_bin_header.SetBinSize((uint)bin_body_aligend.Length);
                 c_bin_header.SetBinCRC32(crc32.UpdateCRC32(0xffffffff, bin_body_aligend, bin_body_aligend.Length));
+                c_bin_header.SetBinHeaderCRC32(crc32.UpdateCRC32(0xffffffff, c_bin_header.GetBinHeader(), BinHeader.LENGHT-sizeof(uint)));
 
                 //Get bin_body_aligend header byte array and Calculate bin_body_aligend header CRC32
                 bin_header = c_bin_header.GetBinHeader();

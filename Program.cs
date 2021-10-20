@@ -12,24 +12,36 @@ namespace AddBinHeader
         static string Folderpath;
         static void Main(string[] args)
         {
-            Console.WriteLine("Bin_Merge");
             Folderpath = Path.GetDirectoryName(System.Reflection.Assembly.GetEntryAssembly().Location);
 
-            if ((args.Length == 0) || (args.Length == 1) || (args.Length == 2))
+            if (args.Length <= 3)
             {
+                if (args.Length == 3)
+                {
+                    MergeBin.setBinFilepath(args[0], Folderpath);
+                    MergeBin.c_bin_header.SetBinName(args[0]);
+                    MergeBin.c_bin_header.SetHardwareVersion(args[1]);
+                    MergeBin.c_bin_header.SetFirmwareVersion(args[2]);
+
+                    Console.WriteLine("Bin file name:" + args[0]);
+                    Console.WriteLine("Hardware Version:" + args[1]);
+                    Console.WriteLine("Firmware Version:" + args[2]);
+                }
                 if (args.Length == 2)
                 {
                     MergeBin.setBinFilepath(args[0], Folderpath);
                     MergeBin.c_bin_header.SetBinName(args[0]);
                     MergeBin.c_bin_header.SetHardwareVersion(args[1]);
 
-                    Console.WriteLine(args[0]);
+                    Console.WriteLine("Bin file name:" + args[0]);
+                    Console.WriteLine("Hardware Version:" + args[1]);
                 }
                 else if (args.Length == 1)
                 {
                     MergeBin.setBinFilepath(args[0], Folderpath);
                     MergeBin.c_bin_header.SetBinName(args[0]);
-                    Console.WriteLine(args[0]);
+
+                    Console.WriteLine("Bin file name:" + args[0]);
                 }
                 else
                 {
